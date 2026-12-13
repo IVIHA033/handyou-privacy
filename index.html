@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>H&amp;You : politique de confidentialité</title>
+<meta name="description" content="Ce que l’application H&amp;You enregistre, où, pour combien de temps, et comment supprimer votre compte.">
+<style>
+:root { --paper: #F5F0E8; --card: #FDFBF7; --ink: #171717; --quiet: #675F53; --line: #DDD1BD; --gold: #C6A15B; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--paper); color: var(--ink);
+  font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Arabic", sans-serif; }
+header, main { max-width: 43rem; margin: 0 auto; padding: 0 1.25rem; }
+header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 1.5rem; padding-top: 2rem; }
+.name { font-weight: 800; font-size: 1.5rem; letter-spacing: -.02em; }
+nav { display: flex; gap: .4rem; }
+nav a { color: var(--ink); text-decoration: none; padding: .4rem .9rem; border-radius: 999px; border: 1px solid var(--line); background: var(--card); font-size: .95rem; }
+nav a:hover { border-color: var(--ink); }
+a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+article { padding: 2.5rem 0 3rem; }
+article + article { border-top: 2px dashed var(--line); }
+h1 { font-size: clamp(1.9rem, 6vw, 2.6rem); line-height: 1.1; letter-spacing: -.025em; font-weight: 800; margin: 0 0 .5rem; }
+[lang="ar"] h1, [lang="ar"] h2 { letter-spacing: 0; }
+.date { color: var(--quiet); margin: 0 0 1.75rem; font-size: .95rem; }
+.date::before { content: ""; display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; background: var(--gold); margin-inline-end: .55rem; }
+section { background: var(--card); border-radius: 24px; padding: 1.3rem 1.4rem 1.4rem; margin-top: .75rem; }
+h2 { font-size: 1.15rem; line-height: 1.25; font-weight: 750; margin: 0 0 .6rem; }
+p { margin: .6rem 0 0; }
+ul { margin: .6rem 0 0; padding-inline-start: 1.15rem; }
+li { margin-top: .5rem; }
+li::marker { color: var(--gold); }
+</style>
+</head>
+<body>
+<header>
+<span class="name">H&amp;You</span>
+<nav aria-label="Langue">
+<a href="#fr" lang="fr">Français</a>
+<a href="#ar" lang="ar">العربية</a>
+<a href="#en" lang="en">English</a>
+</nav>
+</header>
+<main>
+<article id="fr" lang="fr" dir="ltr">
+<h1>Politique de confidentialité</h1>
+<p class="date">Mise à jour le 13 décembre 2026</p>
+<section>
+<h2>En bref</h2>
+<p>H&amp;You est une caisse pour les commerçants. Elle est éditée par Abderrahmane Khatbane. Elle garde ce que vous y écrivez pour faire fonctionner votre commerce, et rien d’autre.</p>
+<p>Pas de publicité, pas de suivi de ce que vous faites ailleurs, aucune donnée vendue ou prêtée.</p>
+</section>
+<section>
+<h2>Ce que l’application enregistre</h2>
+<p>Uniquement ce que vous ou votre équipe saisissez :</p>
+<ul>
+<li>Votre compte : votre e-mail, votre mot de passe (gardé sous une forme qui ne permet à personne de le lire), votre nom, le nom du commerce et de ses magasins.</li>
+<li>Votre équipe : le nom de chaque personne, son rôle, son magasin et son code à 4 chiffres (gardé lui aussi sous une forme illisible).</li>
+<li>Votre activité : les produits, leurs photos et leurs prix d’achat, les ventes, la façon dont elles sont payées, la caisse et les dépenses.</li>
+<li>Vos clients à crédit : leur nom, leur numéro de téléphone si vous le saisissez, ce qu’ils doivent et ce qu’ils ont payé.</li>
+<li>Vos appareils : pour chaque téléphone connecté, un identifiant tiré au hasard, son nom, la date de sa dernière utilisation, et les codes erronés qui y ont été saisis (quand, pour qui).</li>
+</ul>
+</section>
+<section>
+<h2>Appareil photo et photos</h2>
+<p>L’appareil photo sert à photographier vos produits et à lire les codes-barres. La lecture d’un code-barres se fait sur le téléphone : aucune image n’est envoyée pour cela.</p>
+<p>Seules les photos que vous ajoutez à un produit ou à une catégorie sont envoyées au serveur. L’application ne lit pas le reste de votre galerie.</p>
+</section>
+<section>
+<h2>Où sont gardées les données</h2>
+<p>Sur votre téléphone, pour que la caisse continue de vendre sans connexion, et chez notre hébergeur Supabase, sur des serveurs situés dans l’Union européenne (Francfort, Allemagne). Les échanges entre le téléphone et le serveur sont chiffrés.</p>
+<p>Chaque commerce ne voit que ses propres données : le serveur refuse le reste.</p>
+<p>Les photos de produits sont servies par une adresse web longue, impossible à deviner et qui n’est listée nulle part. Une personne qui obtient cette adresse peut voir la photo.</p>
+</section>
+<section>
+<h2>Qui y a accès</h2>
+<p>Personne d’autre que :</p>
+<ul>
+<li>Les personnes de votre équipe, selon leur rôle : un vendeur voit son magasin, un admin voit tout le commerce.</li>
+<li>L’éditeur de l’application, pour l’entretien, les sauvegardes et l’aide que vous lui demandez.</li>
+<li>L’hébergeur Supabase, qui garde les données pour notre compte et ne s’en sert pas pour lui-même.</li>
+<li>Une autorité, si la loi nous y oblige.</li>
+</ul>
+</section>
+<section>
+<h2>Combien de temps</h2>
+<p>Tant que votre compte existe. L’historique des ventes n’est jamais effacé automatiquement : c’est le registre de votre commerce.</p>
+<p>Quand vous supprimez votre compte, tout est effacé du serveur aussitôt. Les copies de sauvegarde faites avant sont détruites au plus tard 90 jours après.</p>
+</section>
+<section>
+<h2>Supprimer votre compte</h2>
+<p>Dans l’application : Plus, puis « Supprimer le compte », avec l’e-mail et le mot de passe du compte. Le commerce, ses magasins, son équipe, ses produits et leurs photos, ses ventes, sa caisse, ses clients et leurs crédits sont supprimés pour toujours, et les appareils connectés sont déconnectés.</p>
+<p>Une personne de l’équipe n’a pas de compte à elle : c’est un admin du commerce qui lui retire l’accès, dans Plus, Équipe.</p>
+<p>Sans l’application : écrivez-nous à abderrahmane-khatbane@outlook.com, depuis l’e-mail du compte ; nous supprimons le compte sous 30 jours.</p>
+</section>
+<section>
+<h2>Vos droits</h2>
+<p>Vous pouvez à tout moment voir et corriger vos données dans l’application, exporter vos ventes en PDF depuis le journal, et supprimer votre compte.</p>
+<p>Selon la loi qui s’applique à vous (au Maroc, la loi 09-08), vous pouvez aussi nous demander une copie de vos données, leur correction ou leur suppression, et vous opposer à un traitement. Écrivez-nous à abderrahmane-khatbane@outlook.com.</p>
+<p>Les informations de vos clients à crédit sont saisies par vous : c’est à vous de les en informer et de répondre à leurs demandes. Nous vous y aidons si vous nous le demandez.</p>
+</section>
+<section>
+<h2>Enfants</h2>
+<p>L’application s’adresse à des commerçants et à leurs employés. Elle n’est pas destinée aux enfants.</p>
+</section>
+<section>
+<h2>Changements et contact</h2>
+<p>Si ce texte change, la date en haut de la page change avec lui.</p>
+<p>Écrivez-nous à abderrahmane-khatbane@outlook.com.</p>
+</section>
+</article>
+
+<article id="ar" lang="ar" dir="rtl">
+<h1>سياسة الخصوصية</h1>
+<p class="date">آخر تحديث: 13 دجنبر 2026</p>
+<section>
+<h2>باختصار</h2>
+<p>H&amp;You صندوق للتجار. ينشره Abderrahmane Khatbane. يحفظ ما تكتبه فيه ليشتغل متجرك، ولا شيء غير ذلك.</p>
+<p>لا إعلانات، ولا تتبّع لما تفعله في أماكن أخرى، ولا تُباع أي معلومة ولا تُعار.</p>
+</section>
+<section>
+<h2>ما يسجّله التطبيق</h2>
+<p>فقط ما تُدخله أنت أو فريقك:</p>
+<ul>
+<li>حسابك: بريدك الإلكتروني، كلمة المرور (محفوظة بشكل لا يستطيع أحد قراءته)، اسمك، اسم المتجر ومحلاته.</li>
+<li>فريقك: اسم كل شخص ودوره ومحله ورمزه من 4 أرقام (محفوظ هو أيضاً بشكل غير مقروء).</li>
+<li>نشاطك: المنتجات وصورها وأثمان شرائها، المبيعات وطريقة أدائها، الصندوق والمصاريف.</li>
+<li>الزبناء المدينون: الاسم، ورقم الهاتف إن أدخلته، وما عليهم وما أدّوه.</li>
+<li>أجهزتك: لكل هاتف مربوط معرّف عشوائي، اسمه، تاريخ آخر استعمال، والرموز الخاطئة التي أُدخلت فيه (متى ولمن).</li>
+</ul>
+</section>
+<section>
+<h2>الكاميرا والصور</h2>
+<p>تُستعمل الكاميرا لتصوير منتجاتك وقراءة الباركود. قراءة الباركود تتم على الهاتف: لا تُرسل أي صورة من أجل ذلك.</p>
+<p>لا تُرسل إلى الخادم إلا الصور التي تضيفها إلى منتج أو فئة. التطبيق لا يقرأ باقي صورك.</p>
+</section>
+<section>
+<h2>أين تُحفظ المعلومات</h2>
+<p>على هاتفك، ليستمر الصندوق في البيع بدون اتصال، وعند مستضيفنا Supabase على خوادم داخل الاتحاد الأوروبي (فرانكفورت، ألمانيا). الاتصال بين الهاتف والخادم مشفّر.</p>
+<p>كل متجر لا يرى إلا معلوماته: الخادم يرفض ما سواها.</p>
+<p>صور المنتجات تُعرض عبر عنوان ويب طويل لا يمكن تخمينه وغير مدرج في أي مكان. من حصل على هذا العنوان يستطيع رؤية الصورة.</p>
+</section>
+<section>
+<h2>من يصل إليها</h2>
+<p>لا أحد غير:</p>
+<ul>
+<li>أعضاء فريقك حسب دورهم: البائع يرى محله، والمدير يرى المتجر كله.</li>
+<li>ناشر التطبيق، للصيانة والنسخ الاحتياطية والمساعدة التي تطلبها منه.</li>
+<li>المستضيف Supabase، يحفظ المعلومات لحسابنا ولا يستعملها لنفسه.</li>
+<li>سلطة مختصة، إذا ألزمنا القانون بذلك.</li>
+</ul>
+</section>
+<section>
+<h2>إلى متى</h2>
+<p>ما دام حسابك موجوداً. سجل المبيعات لا يُمحى تلقائياً أبداً: هو سجل متجرك.</p>
+<p>عندما تحذف حسابك يُمحى كل شيء من الخادم فوراً. النسخ الاحتياطية السابقة تُتلف خلال 90 يوماً على الأكثر.</p>
+</section>
+<section>
+<h2>حذف حسابك</h2>
+<p>من التطبيق: المزيد، ثم «حذف الحساب»، بالبريد الإلكتروني وكلمة المرور الخاصين بالحساب. يُحذف نهائياً المتجر ومحلاته وفريقه ومنتجاته وصورها ومبيعاته وصندوقه وزبناؤه وديونهم، وتُفصل الأجهزة المربوطة.</p>
+<p>عضو الفريق ليس له حساب خاص: مدير المتجر هو من يسحب منه الدخول، من المزيد، الفريق.</p>
+<p>بدون التطبيق: راسلنا على <bdi dir="ltr">abderrahmane-khatbane@outlook.com</bdi> من بريد الحساب، ونحذف الحساب خلال 30 يوماً.</p>
+</section>
+<section>
+<h2>حقوقك</h2>
+<p>يمكنك في أي وقت رؤية معلوماتك وتصحيحها في التطبيق، وتصدير مبيعاتك بصيغة PDF من السجل، وحذف حسابك.</p>
+<p>وحسب القانون المطبّق عليك (في المغرب القانون 09-08)، يمكنك أيضاً أن تطلب منا نسخة من معلوماتك أو تصحيحها أو حذفها، وأن تعترض على معالجتها. راسلنا على <bdi dir="ltr">abderrahmane-khatbane@outlook.com</bdi>.</p>
+<p>معلومات زبنائك المدينين تُدخلها أنت: عليك إخبارهم والرد على طلباتهم. نساعدك في ذلك إن طلبت.</p>
+</section>
+<section>
+<h2>الأطفال</h2>
+<p>التطبيق موجّه للتجار ومستخدميهم، وليس موجّهاً للأطفال.</p>
+</section>
+<section>
+<h2>التغييرات والتواصل</h2>
+<p>إذا تغيّر هذا النص تغيّر معه التاريخ أعلى الصفحة.</p>
+<p>راسلنا على <bdi dir="ltr">abderrahmane-khatbane@outlook.com</bdi>.</p>
+</section>
+</article>
+
+<article id="en" lang="en" dir="ltr">
+<h1>Privacy policy</h1>
+<p class="date">Updated December 13, 2026</p>
+<section>
+<h2>In short</h2>
+<p>H&amp;You is a till for shopkeepers. It is published by Abderrahmane Khatbane. It keeps what you write in it to run your business, and nothing else.</p>
+<p>No advertising, no tracking of what you do elsewhere, no data sold or lent.</p>
+</section>
+<section>
+<h2>What the app records</h2>
+<p>Only what you or your team enter:</p>
+<ul>
+<li>Your account: your email, your password (kept in a form nobody can read), your name, the name of the business and of its shops.</li>
+<li>Your team: each person’s name, role, shop and 4-digit code (also kept in an unreadable form).</li>
+<li>Your activity: products, their photos and purchase prices, sales and how they were paid, the till’s cash and expenses.</li>
+<li>Your credit customers: their name, their phone number if you enter it, what they owe and what they have paid.</li>
+<li>Your devices: for each connected phone, a random identifier, its name, the date it was last used, and the wrong codes typed on it (when, for whom).</li>
+</ul>
+</section>
+<section>
+<h2>Camera and photos</h2>
+<p>The camera is used to photograph your products and to read barcodes. A barcode is read on the phone: no image is sent for it.</p>
+<p>Only the photos you add to a product or a category are sent to the server. The app does not read the rest of your gallery.</p>
+</section>
+<section>
+<h2>Where the data is kept</h2>
+<p>On your phone, so the till keeps selling without a connection, and with our hosting provider Supabase, on servers in the European Union (Frankfurt, Germany). Exchanges between the phone and the server are encrypted.</p>
+<p>Each business sees only its own data: the server refuses the rest.</p>
+<p>Product photos are served from a long web address that cannot be guessed and is listed nowhere. Someone who obtains that address can see the photo.</p>
+</section>
+<section>
+<h2>Who has access</h2>
+<p>Nobody but:</p>
+<ul>
+<li>The people of your team, by role: a seller sees their shop, an admin sees the whole business.</li>
+<li>The publisher of the app, for maintenance, backups and the help you ask for.</li>
+<li>The hosting provider Supabase, which keeps the data on our behalf and does not use it for itself.</li>
+<li>An authority, if the law requires it of us.</li>
+</ul>
+</section>
+<section>
+<h2>For how long</h2>
+<p>As long as your account exists. The sales history is never erased automatically: it is your business’s record.</p>
+<p>When you delete your account, everything is erased from the server at once. Backup copies made before are destroyed within 90 days.</p>
+</section>
+<section>
+<h2>Deleting your account</h2>
+<p>In the app: Plus, then “Supprimer le compte” (Delete the account), with the account’s email and password. The business, its shops, team, products and their photos, sales, cash, customers and their credits are deleted for good, and the connected devices are disconnected.</p>
+<p>A member of the team has no account of their own: an admin of the business removes their access, in Plus, Équipe (Team).</p>
+<p>Without the app: write to us at abderrahmane-khatbane@outlook.com, from the account’s email; we delete the account within 30 days.</p>
+</section>
+<section>
+<h2>Your rights</h2>
+<p>At any time you can see and correct your data in the app, export your sales as a PDF from the journal, and delete your account.</p>
+<p>Depending on the law that applies to you (in Morocco, law 09-08), you can also ask us for a copy of your data, its correction or its deletion, and object to a processing. Write to us at abderrahmane-khatbane@outlook.com.</p>
+<p>Your credit customers’ information is entered by you: it is for you to inform them and answer their requests. We help if you ask.</p>
+</section>
+<section>
+<h2>Children</h2>
+<p>The app is for shopkeepers and their staff. It is not intended for children.</p>
+</section>
+<section>
+<h2>Changes and contact</h2>
+<p>If this text changes, the date at the top of the page changes with it.</p>
+<p>Write to us at abderrahmane-khatbane@outlook.com.</p>
+</section>
+</article>
+
+</main>
+</body>
+</html>
