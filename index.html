@@ -18,6 +18,7 @@ header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content:
 nav { display: flex; gap: .4rem; }
 nav a { color: var(--ink); text-decoration: none; padding: .4rem .9rem; border-radius: 999px; border: 1px solid var(--line); background: var(--card); font-size: .95rem; }
 nav a:hover { border-color: var(--ink); }
+a { color: var(--ink); text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 article { padding: 2.5rem 0 3rem; }
 article + article { border-top: 2px dashed var(--line); }
@@ -31,6 +32,7 @@ p { margin: .6rem 0 0; }
 ul { margin: .6rem 0 0; padding-inline-start: 1.15rem; }
 li { margin-top: .5rem; }
 li::marker { color: var(--gold); }
+.more { margin-top: 1.25rem; }
 </style>
 </head>
 <body>
@@ -92,12 +94,12 @@ li::marker { color: var(--gold); }
 <h2>Supprimer votre compte</h2>
 <p>Dans l’application : Plus, puis « Supprimer le compte », avec l’e-mail et le mot de passe du compte. Le commerce, ses magasins, son équipe, ses produits et leurs photos, ses ventes, sa caisse, ses clients et leurs crédits sont supprimés pour toujours, et les appareils connectés sont déconnectés.</p>
 <p>Une personne de l’équipe n’a pas de compte à elle : c’est un admin du commerce qui lui retire l’accès, dans Plus, Équipe.</p>
-<p>Sans l’application : écrivez-nous à abderrahmane-khatbane@outlook.com, depuis l’e-mail du compte ; nous supprimons le compte sous 30 jours.</p>
+<p>Sans l’application : écrivez-nous à <a href="mailto:abderrahmane-khatbane@outlook.com">abderrahmane-khatbane@outlook.com</a>, depuis l’e-mail du compte ; nous supprimons le compte sous 30 jours.</p>
 </section>
 <section>
 <h2>Vos droits</h2>
 <p>Vous pouvez à tout moment voir et corriger vos données dans l’application, exporter vos ventes en PDF depuis le journal, et supprimer votre compte.</p>
-<p>Selon la loi qui s’applique à vous (au Maroc, la loi 09-08), vous pouvez aussi nous demander une copie de vos données, leur correction ou leur suppression, et vous opposer à un traitement. Écrivez-nous à abderrahmane-khatbane@outlook.com.</p>
+<p>Selon la loi qui s’applique à vous (au Maroc, la loi 09-08), vous pouvez aussi nous demander une copie de vos données, leur correction ou leur suppression, et vous opposer à un traitement. Écrivez-nous à <a href="mailto:abderrahmane-khatbane@outlook.com">abderrahmane-khatbane@outlook.com</a>.</p>
 <p>Les informations de vos clients à crédit sont saisies par vous : c’est à vous de les en informer et de répondre à leurs demandes. Nous vous y aidons si vous nous le demandez.</p>
 </section>
 <section>
@@ -107,7 +109,7 @@ li::marker { color: var(--gold); }
 <section>
 <h2>Changements et contact</h2>
 <p>Si ce texte change, la date en haut de la page change avec lui.</p>
-<p>Écrivez-nous à abderrahmane-khatbane@outlook.com.</p>
+<p>Écrivez-nous à <a href="mailto:abderrahmane-khatbane@outlook.com">abderrahmane-khatbane@outlook.com</a>.</p>
 </section>
 </article>
 
@@ -160,12 +162,12 @@ li::marker { color: var(--gold); }
 <h2>حذف حسابك</h2>
 <p>من التطبيق: المزيد، ثم «حذف الحساب»، بالبريد الإلكتروني وكلمة المرور الخاصين بالحساب. يُحذف نهائياً المتجر ومحلاته وفريقه ومنتجاته وصورها ومبيعاته وصندوقه وزبناؤه وديونهم، وتُفصل الأجهزة المربوطة.</p>
 <p>عضو الفريق ليس له حساب خاص: مدير المتجر هو من يسحب منه الدخول، من المزيد، الفريق.</p>
-<p>بدون التطبيق: راسلنا على <bdi dir="ltr">abderrahmane-khatbane@outlook.com</bdi> من بريد الحساب، ونحذف الحساب خلال 30 يوماً.</p>
+<p>بدون التطبيق: راسلنا على <bdi dir="ltr"><a href="mailto:abderrahmane-khatbane@outlook.com">abderrahmane-khatbane@outlook.com</a></bdi> من بريد الحساب، ونحذف الحساب خلال 30 يوماً.</p>
 </section>
 <section>
 <h2>حقوقك</h2>
 <p>يمكنك في أي وقت رؤية معلوماتك وتصحيحها في التطبيق، وتصدير مبيعاتك بصيغة PDF من السجل، وحذف حسابك.</p>
-<p>وحسب القانون المطبّق عليك (في المغرب القانون 09-08)، يمكنك أيضاً أن تطلب منا نسخة من معلوماتك أو تصحيحها أو حذفها، وأن تعترض على معالجتها. راسلنا على <bdi dir="ltr">abderrahmane-khatbane@outlook.com</bdi>.</p>
+<p>وحسب القانون المطبّق عليك (في المغرب القانون 09-08)، يمكنك أيضاً أن تطلب منا نسخة من معلوماتك أو تصحيحها أو حذفها، وأن تعترض على معالجتها. راسلنا على <bdi dir="ltr"><a href="mailto:abderrahmane-khatbane@outlook.com">abderrahmane-khatbane@outlook.com</a></bdi>.</p>
 <p>معلومات زبنائك المدينين تُدخلها أنت: عليك إخبارهم والرد على طلباتهم. نساعدك في ذلك إن طلبت.</p>
 </section>
 <section>
@@ -175,7 +177,7 @@ li::marker { color: var(--gold); }
 <section>
 <h2>التغييرات والتواصل</h2>
 <p>إذا تغيّر هذا النص تغيّر معه التاريخ أعلى الصفحة.</p>
-<p>راسلنا على <bdi dir="ltr">abderrahmane-khatbane@outlook.com</bdi>.</p>
+<p>راسلنا على <bdi dir="ltr"><a href="mailto:abderrahmane-khatbane@outlook.com">abderrahmane-khatbane@outlook.com</a></bdi>.</p>
 </section>
 </article>
 
@@ -228,12 +230,12 @@ li::marker { color: var(--gold); }
 <h2>Deleting your account</h2>
 <p>In the app: Plus, then “Supprimer le compte” (Delete the account), with the account’s email and password. The business, its shops, team, products and their photos, sales, cash, customers and their credits are deleted for good, and the connected devices are disconnected.</p>
 <p>A member of the team has no account of their own: an admin of the business removes their access, in Plus, Équipe (Team).</p>
-<p>Without the app: write to us at abderrahmane-khatbane@outlook.com, from the account’s email; we delete the account within 30 days.</p>
+<p>Without the app: write to us at <a href="mailto:abderrahmane-khatbane@outlook.com">abderrahmane-khatbane@outlook.com</a>, from the account’s email; we delete the account within 30 days.</p>
 </section>
 <section>
 <h2>Your rights</h2>
 <p>At any time you can see and correct your data in the app, export your sales as a PDF from the journal, and delete your account.</p>
-<p>Depending on the law that applies to you (in Morocco, law 09-08), you can also ask us for a copy of your data, its correction or its deletion, and object to a processing. Write to us at abderrahmane-khatbane@outlook.com.</p>
+<p>Depending on the law that applies to you (in Morocco, law 09-08), you can also ask us for a copy of your data, its correction or its deletion, and object to a processing. Write to us at <a href="mailto:abderrahmane-khatbane@outlook.com">abderrahmane-khatbane@outlook.com</a>.</p>
 <p>Your credit customers’ information is entered by you: it is for you to inform them and answer their requests. We help if you ask.</p>
 </section>
 <section>
@@ -243,10 +245,9 @@ li::marker { color: var(--gold); }
 <section>
 <h2>Changes and contact</h2>
 <p>If this text changes, the date at the top of the page changes with it.</p>
-<p>Write to us at abderrahmane-khatbane@outlook.com.</p>
+<p>Write to us at <a href="mailto:abderrahmane-khatbane@outlook.com">abderrahmane-khatbane@outlook.com</a>.</p>
 </section>
 </article>
-
 </main>
 </body>
 </html>
