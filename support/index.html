@@ -59,8 +59,8 @@ li::marker { color: var(--gold); }
 </section>
 <section>
 <h2>H&amp;You et les paiements</h2>
-<p>L’application ne prend aucun paiement. « Espèces », « TPE » et « Carnet » servent à noter comment une vente est payée : une carte passe sur le TPE du magasin, qui n’est pas relié à l’application.</p>
-<p>Le Carnet est le cahier du magasin : ce qu’un client a pris et paiera plus tard, et ce qu’il a déjà versé. Rien n’y est prêté, et l’application n’ajoute ni intérêts ni frais.</p>
+<p>L’application ne prend aucun paiement. « Espèces », « TPE » et « Crédit » servent à noter comment une vente est payée : une carte passe sur le TPE du magasin, qui n’est pas relié à l’application.</p>
+<p>« Crédit » note ce qu’un client a pris au magasin et paiera plus tard, et ce qu’il a déjà versé. L’application ne prête pas d’argent et n’ajoute ni intérêts ni frais.</p>
 </section>
 <section>
 <h2>Un autre téléphone</h2>
@@ -92,8 +92,10 @@ li::marker { color: var(--gold); }
 </section>
 <section>
 <h2>Vos fournisseurs et leurs échéances</h2>
-<p>Un admin les trouve dans Plus, Fournisseurs. « Nouveau bon » note une livraison (date, numéro, montant, photo du bon) et comment elle est payée : plus tard, en espèces, par chèque ou par effet.</p>
-<p>« Échéancier » montre, mois par mois, les effets et les chèques à payer, à qui et quel jour. Si vous autorisez les rappels, le téléphone prévient 10 jours avant, 3 jours avant et le jour même. Une fois l’effet payé par la banque, touchez « Marquer payé ».</p>
+<p>Un admin les trouve dans Plus, Fournisseurs. « Nouveau bon » note une livraison (date, numéro, montant, photo du bon) et comment elle est payée : plus tard, en espèces ou par LCN (lettre de change).</p>
+<p>« Noter un règlement » : cochez les bons à payer, puis tapez le montant, le numéro et l’échéance de la LCN. « Ajouter une LCN » en note plusieurs avant d’enregistrer. Chaque bon dit ensuite quelles LCN l’ont payé, et chaque LCN quels bons elle paie.</p>
+<p>Si le fournisseur vous fait grâce d’un reste (40 000 donnés pour 40 240), choisissez « Remise » sous le total, ou plus tard « Compter le reste en remise » dans la fiche du bon : il ne reste rien à payer.</p>
+<p>« Échéancier » montre, mois par mois, les LCN à payer, à qui et quel jour. Si vous autorisez les rappels, le téléphone prévient 10 jours avant, 3 jours avant et le jour même. Une fois la LCN payée par la banque, touchez « Marquer payé ».</p>
 <p>Un bon ou un règlement annulé reste visible, barré, tant que vous ne le supprimez pas (« Supprimer le bon », « Supprimer le règlement »).</p>
 <p>L’application ne paie rien elle-même et n’est pas reliée à votre banque : elle vous le rappelle.</p>
 </section>
@@ -118,8 +120,8 @@ li::marker { color: var(--gold); }
 </section>
 <section>
 <h2>H&amp;You والأداء</h2>
-<p>التطبيق لا يستقبل أي أداء. «نقدًا» و«بالبطاقة» و«الدفتر» لتسجيل طريقة أداء البيعة: البطاقة تمر على جهاز المحل، وهو غير مرتبط بالتطبيق.</p>
-<p>«الدفتر» هو كناش المحل: ما أخذه الزبون وسيؤديه لاحقًا، وما أدّاه منه. لا يُقرض فيه أي مال، ولا يضيف التطبيق فائدة ولا رسومًا.</p>
+<p>التطبيق لا يستقبل أي أداء. «نقدًا» و«بالبطاقة» و«دَين» لتسجيل طريقة أداء البيعة: البطاقة تمر على جهاز المحل، وهو غير مرتبط بالتطبيق.</p>
+<p>«دَين» يسجّل ما أخذه الزبون من المحل وسيؤديه لاحقًا، وما أدّاه منه. التطبيق لا يقرض المال، ولا يضيف فائدة ولا رسومًا.</p>
 </section>
 <section>
 <h2>هاتف آخر</h2>
@@ -151,8 +153,10 @@ li::marker { color: var(--gold); }
 </section>
 <section>
 <h2>موردوك ومواعيد أدائهم</h2>
-<p>يجدهم المدير في المزيد، الموردون. «وصل جديد» يسجّل سلعة وصلت (التاريخ والرقم والمبلغ وصورة الوصل) وكيف تُؤدّى: لاحقًا، أو نقدًا، أو بشيك، أو بكمبيالة.</p>
-<p>«مواعيد الأداء» تُظهر شهرًا بشهر الكمبيالات والشيكات التي يجب أداؤها، ولمن وفي أي يوم. إن سمحت بالتذكيرات، ينبّهك الهاتف قبل 10 أيام، وقبل 3 أيام، وفي اليوم نفسه. عندما يؤدي البنك الكمبيالة، المس «تم أداؤها».</p>
+<p>يجدهم المدير في المزيد، الموردون. «وصل جديد» يسجّل سلعة وصلت (التاريخ والرقم والمبلغ وصورة الوصل) وكيف تُؤدّى: لاحقًا، أو نقدًا، أو بكمبيالة.</p>
+<p>«تسجيل أداء»: اختر الوصولات التي تريد أداءها، ثم اكتب مبلغ الكمبيالة ورقمها وتاريخ استحقاقها. «إضافة كمبيالة» تسجّل أكثر من واحدة قبل الحفظ. بعدها يبيّن كل وصل الكمبيالات التي أدّته، وكل كمبيالة الوصولات التي تؤديها.</p>
+<p>إذا تنازل لك المورّد عن الباقي (أعطيته 40 000 عن 40 240)، اختر «تخفيض» تحت المجموع، أو لاحقًا «احتساب الباقي تخفيضًا» في صفحة الوصل: لا يبقى شيء للأداء.</p>
+<p>«مواعيد الأداء» تُظهر شهرًا بشهر الكمبيالات التي يجب أداؤها، ولمن وفي أي يوم. إن سمحت بالتذكيرات، ينبّهك الهاتف قبل 10 أيام، وقبل 3 أيام، وفي اليوم نفسه. عندما يؤدي البنك الكمبيالة، المس «تم أداؤها».</p>
 <p>الوصل أو الأداء الملغى يبقى ظاهرًا ومشطوبًا إلى أن تحذفه («حذف الوصل»، «حذف الأداء»).</p>
 <p>التطبيق لا يؤدي شيئًا بنفسه وليس مرتبطًا ببنكك: هو يذكّرك فقط.</p>
 </section>
@@ -177,8 +181,8 @@ li::marker { color: var(--gold); }
 </section>
 <section>
 <h2>H&amp;You and payments</h2>
-<p>The app takes no payment. “Espèces” (cash), “TPE” (card) and “Carnet” (notebook) are there to write down how a sale is paid: a card goes through the shop’s own card terminal, which is not connected to the app.</p>
-<p>Carnet is the shop’s notebook: what a customer took and will pay for later, and what they have already paid. Nothing is lent in it, and the app adds no interest and no fee.</p>
+<p>The app takes no payment. “Espèces” (cash), “TPE” (card) and “Crédit” (credit) are there to write down how a sale is paid: a card goes through the shop’s own card terminal, which is not connected to the app.</p>
+<p>“Crédit” writes down what a customer took from the shop and will pay for later, and what they have already paid. The app lends no money and adds no interest and no fee.</p>
 </section>
 <section>
 <h2>Another phone</h2>
@@ -210,8 +214,10 @@ li::marker { color: var(--gold); }
 </section>
 <section>
 <h2>Your suppliers and their due dates</h2>
-<p>An admin finds them in Plus, Fournisseurs (suppliers). “Nouveau bon” writes down a delivery (date, number, amount, photo of the delivery note) and how it is paid: later, in cash, by cheque or by bill of exchange.</p>
-<p>“Échéancier” shows, month by month, the bills of exchange and cheques to be paid, to whom and on which day. If you allow reminders, the phone tells you 10 days before, 3 days before and on the day. Once the bank has paid one, tap “Marquer payé”.</p>
+<p>An admin finds them in Plus, Fournisseurs (suppliers). “Nouveau bon” writes down a delivery (date, number, amount, photo of the delivery note) and how it is paid: later, in cash or by LCN (bill of exchange).</p>
+<p>“Noter un règlement”: tick the delivery notes to pay, then type the LCN’s amount, number and due date. “Ajouter une LCN” writes down several before saving. Each delivery note then says which LCN paid it, and each LCN which notes it pays.</p>
+<p>If the supplier lets go of what is left (40,000 given for 40,240), pick “Remise” (discount) under the total, or later “Compter le reste en remise” in the delivery note: nothing is left to pay.</p>
+<p>“Échéancier” shows, month by month, the LCN to be paid, to whom and on which day. If you allow reminders, the phone tells you 10 days before, 3 days before and on the day. Once the bank has paid one, tap “Marquer payé”.</p>
 <p>A cancelled delivery note or payment stays visible, struck through, until you delete it (“Supprimer le bon”, “Supprimer le règlement”).</p>
 <p>The app pays nothing itself and is not connected to your bank: it reminds you.</p>
 </section>
