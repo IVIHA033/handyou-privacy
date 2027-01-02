@@ -59,8 +59,9 @@ li::marker { color: var(--gold); }
 </section>
 <section>
 <h2>H&amp;You et les paiements</h2>
-<p>L’application ne prend aucun paiement. « Espèces », « TPE » et « Crédit » servent à noter comment une vente est payée : une carte passe sur le TPE du magasin, qui n’est pas relié à l’application.</p>
+<p>L’application ne prend aucun paiement. « Espèces », « TPE », « Crédit » et « Avance » servent à noter comment une vente est payée : une carte passe sur le TPE du magasin, qui n’est pas relié à l’application.</p>
 <p>« Crédit » note ce qu’un client a pris au magasin et paiera plus tard, et ce qu’il a déjà versé. L’application ne prête pas d’argent et n’ajoute ni intérêts ni frais.</p>
+<p>« Avance » note ce qu’un client laisse aujourd’hui pour des articles qui l’attendent. Chaque jour du Journal compte l’argent donné ce jour-là : 300 DH aujourd’hui, 400 DH demain. Le nom du client est facultatif. S’il renonce, vous notez si l’avance est rendue ou gardée.</p>
 </section>
 <section>
 <h2>Un autre téléphone</h2>
@@ -83,17 +84,22 @@ li::marker { color: var(--gold); }
 </section>
 <section>
 <h2>Corriger une vente</h2>
-<p>Dans les 10 minutes, celui qui a fait la vente la reprend avec « Corriger » : elle revient sur le ticket, à refaire.</p>
-<p>Plus tard, un admin l’annule depuis le Journal (un vendeur aussi, si un admin lui en a donné le droit). Une vente annulée reste visible, barrée, tant qu’un admin ne la supprime pas (« Supprimer la vente »).</p>
+<p>Dans les 10 minutes, celui qui a fait la vente la reprend avec « Corriger » : elle revient sur le ticket, et rien ne change tant qu’il ne l’encaisse pas de nouveau.</p>
+<p>Un admin corrige une vente de n’importe quel jour depuis le Journal (un vendeur aussi, si un admin lui en a donné le droit) : comment elle est payée, un article, un prix. Elle garde sa date et son vendeur ; l’ancienne reste visible, barrée.</p>
+<p>Une vente ou une dépense oubliée se note aussi sur un jour passé : ouvrez ce jour dans le Journal, puis « Ajouter une vente » ou « Dépense ». La fiche de la vente dit quand elle a été ajoutée.</p>
+<p>Une vente annulée reste visible, barrée, tant qu’un admin ne la supprime pas (« Supprimer la vente »).</p>
 </section>
 <section>
 <h2>Vos ventes, jour après jour</h2>
+<p>Dans le Journal, chaque vendeur trouve toutes les ventes de son magasin, avec le nom de celui qui a vendu : celles d’aujourd’hui, et les jours passés si un admin lui en a donné le droit.</p>
 <p>Un admin ouvre n’importe quel jour passé dans le Journal (« Autre jour ») et exporte un jour ou un mois en PDF (« Exporter en PDF ») pour l’imprimer ou le garder.</p>
 </section>
 <section>
 <h2>Vos fournisseurs et leurs échéances</h2>
 <p>Un admin les trouve dans Plus, Fournisseurs. « Nouveau bon » note une livraison (date, numéro, montant, photo du bon) et comment elle est payée : plus tard, en espèces ou par LCN (lettre de change).</p>
 <p>« Noter un règlement » : cochez les bons à payer, puis tapez le montant, le numéro et l’échéance de la LCN. « Ajouter une LCN » en note plusieurs avant d’enregistrer. Chaque bon dit ensuite quelles LCN l’ont payé, et chaque LCN quels bons elle paie.</p>
+<p>Une LCN notée sans bon reste à part : elle ne paie aucun bon, ni ancien ni nouveau, tant que vous ne le dites pas (« Choisir les bons qu’il paie »).</p>
+<p>Des bons payés par quelqu’un d’autre : cochez-les, puis « Autre personne » et son nom. Cet argent n’est pas compté dans ce que vous payez, et la marchandise reste comptée chez le fournisseur.</p>
 <p>Si le fournisseur vous fait grâce d’un reste (40 000 donnés pour 40 240), choisissez « Remise » sous le total, ou plus tard « Compter le reste en remise » dans la fiche du bon : il ne reste rien à payer.</p>
 <p>« Échéancier » montre, mois par mois, les LCN à payer, à qui et quel jour. Si vous autorisez les rappels, le téléphone prévient 10 jours avant, 3 jours avant et le jour même. Une fois la LCN payée par la banque, touchez « Marquer payé ».</p>
 <p>Un bon ou un règlement annulé reste visible, barré, tant que vous ne le supprimez pas (« Supprimer le bon », « Supprimer le règlement »).</p>
@@ -120,8 +126,9 @@ li::marker { color: var(--gold); }
 </section>
 <section>
 <h2>H&amp;You والأداء</h2>
-<p>التطبيق لا يستقبل أي أداء. «نقدًا» و«بالبطاقة» و«دَين» لتسجيل طريقة أداء البيعة: البطاقة تمر على جهاز المحل، وهو غير مرتبط بالتطبيق.</p>
+<p>التطبيق لا يستقبل أي أداء. «نقدًا» و«بالبطاقة» و«دَين» و«تسبيق» لتسجيل طريقة أداء البيعة: البطاقة تمر على جهاز المحل، وهو غير مرتبط بالتطبيق.</p>
 <p>«دَين» يسجّل ما أخذه الزبون من المحل وسيؤديه لاحقًا، وما أدّاه منه. التطبيق لا يقرض المال، ولا يضيف فائدة ولا رسومًا.</p>
+<p>«تسبيق» يسجّل ما يتركه الزبون اليوم مقابل سلعة تنتظره. كل يوم في السجل يحسب المال الذي أُدي فيه: 300 درهم اليوم و400 درهم غدًا. اسم الزبون اختياري. إذا تراجع، تسجّل هل أُرجع التسبيق أم بقي عندك.</p>
 </section>
 <section>
 <h2>هاتف آخر</h2>
@@ -144,17 +151,22 @@ li::marker { color: var(--gold); }
 </section>
 <section>
 <h2>تصحيح بيعة</h2>
-<p>خلال 10 دقائق، يستعيد من قام بالبيعة بيعته بـ«تصحيح»: ترجع إلى التذكرة ليعيدها.</p>
-<p>بعد ذلك، يلغيها مدير من السجل (وبائع أيضًا إذا أعطاه مدير هذا الحق). البيعة الملغاة تبقى ظاهرة ومشطوبة إلى أن يحذفها مدير («حذف البيع»).</p>
+<p>خلال 10 دقائق، يستعيد من قام بالبيعة بيعته بـ«تصحيح»: ترجع إلى التذكرة، ولا يتغير شيء ما لم يحصّلها من جديد.</p>
+<p>يصحّح المدير بيعة أي يوم من السجل (وبائع أيضًا إذا أعطاه مدير هذا الحق): طريقة أدائها، أو قطعة، أو ثمنًا. تحتفظ بتاريخها وبائعها، وتبقى القديمة ظاهرة ومشطوبة.</p>
+<p>البيعة المنسية أو المصروف المنسي يُسجَّلان أيضًا في يوم سابق: افتح ذلك اليوم في السجل، ثم «إضافة بيعة» أو «مصروف». تذكر ورقة البيعة متى أُضيفت.</p>
+<p>البيعة الملغاة تبقى ظاهرة ومشطوبة إلى أن يحذفها مدير («حذف البيع»).</p>
 </section>
 <section>
 <h2>مبيعاتك يومًا بيوم</h2>
+<p>في السجل، يجد كل بائع جميع مبيعات محله مع اسم من باع: مبيعات اليوم، والأيام السابقة إن منحه المدير ذلك.</p>
 <p>يفتح المدير أي يوم سابق في السجل («يوم آخر»)، ويصدّر يومًا أو شهرًا بصيغة PDF («تصدير ملف PDF») لطباعته أو حفظه.</p>
 </section>
 <section>
 <h2>موردوك ومواعيد أدائهم</h2>
 <p>يجدهم المدير في المزيد، الموردون. «وصل جديد» يسجّل سلعة وصلت (التاريخ والرقم والمبلغ وصورة الوصل) وكيف تُؤدّى: لاحقًا، أو نقدًا، أو بكمبيالة.</p>
 <p>«تسجيل أداء»: اختر الوصولات التي تريد أداءها، ثم اكتب مبلغ الكمبيالة ورقمها وتاريخ استحقاقها. «إضافة كمبيالة» تسجّل أكثر من واحدة قبل الحفظ. بعدها يبيّن كل وصل الكمبيالات التي أدّته، وكل كمبيالة الوصولات التي تؤديها.</p>
+<p>الكمبيالة المسجّلة بدون وصل تبقى منفصلة: لا تؤدي أي وصل، قديم أو جديد، ما لم تحدد ذلك («اختيار الوصولات التي يؤدّيها»).</p>
+<p>وصولات أدّاها شخص آخر: اخترها، ثم «شخص آخر» واسمه. لا يُحسب هذا المال فيما تؤديه أنت، وتبقى السلعة محسوبة عند المورّد.</p>
 <p>إذا تنازل لك المورّد عن الباقي (أعطيته 40 000 عن 40 240)، اختر «تخفيض» تحت المجموع، أو لاحقًا «احتساب الباقي تخفيضًا» في صفحة الوصل: لا يبقى شيء للأداء.</p>
 <p>«مواعيد الأداء» تُظهر شهرًا بشهر الكمبيالات التي يجب أداؤها، ولمن وفي أي يوم. إن سمحت بالتذكيرات، ينبّهك الهاتف قبل 10 أيام، وقبل 3 أيام، وفي اليوم نفسه. عندما يؤدي البنك الكمبيالة، المس «تم أداؤها».</p>
 <p>الوصل أو الأداء الملغى يبقى ظاهرًا ومشطوبًا إلى أن تحذفه («حذف الوصل»، «حذف الأداء»).</p>
@@ -181,8 +193,9 @@ li::marker { color: var(--gold); }
 </section>
 <section>
 <h2>H&amp;You and payments</h2>
-<p>The app takes no payment. “Espèces” (cash), “TPE” (card) and “Crédit” (credit) are there to write down how a sale is paid: a card goes through the shop’s own card terminal, which is not connected to the app.</p>
+<p>The app takes no payment. “Espèces” (cash), “TPE” (card), “Crédit” (credit) and “Avance” (advance) are there to write down how a sale is paid: a card goes through the shop’s own card terminal, which is not connected to the app.</p>
 <p>“Crédit” writes down what a customer took from the shop and will pay for later, and what they have already paid. The app lends no money and adds no interest and no fee.</p>
+<p>“Avance” writes down what a customer leaves today for items kept for them. Each day of the Journal counts the money given that day: 300 DH today, 400 DH tomorrow. The customer’s name is optional. If they give up, you write down whether the advance is given back or kept.</p>
 </section>
 <section>
 <h2>Another phone</h2>
@@ -205,17 +218,22 @@ li::marker { color: var(--gold); }
 </section>
 <section>
 <h2>Correcting a sale</h2>
-<p>Within 10 minutes, whoever made the sale takes it back with “Corriger”: it returns to the ticket, to be made again.</p>
-<p>Later, an admin cancels it from the Journal (a seller too, if an admin gave them that right). A cancelled sale stays visible, struck through, until an admin deletes it (“Supprimer la vente”).</p>
+<p>Within 10 minutes, whoever made the sale takes it back with “Corriger”: it returns to the ticket, and nothing changes until they cash it in again.</p>
+<p>An admin corrects a sale of any day from the Journal (a seller too, if an admin gave them that right): how it was paid, an item, a price. It keeps its date and its seller; the old one stays visible, struck through.</p>
+<p>A forgotten sale or expense is written on a past day too: open that day in the Journal, then “Ajouter une vente” or “Dépense”. The sale’s page says when it was added.</p>
+<p>A cancelled sale stays visible, struck through, until an admin deletes it (“Supprimer la vente”).</p>
 </section>
 <section>
 <h2>Your sales, day by day</h2>
+<p>In the Journal, each seller finds every sale of their shop, with the name of who sold: today’s, and past days if an admin gave them that right.</p>
 <p>An admin opens any past day in the Journal (“Autre jour”) and exports a day or a month as a PDF (“Exporter en PDF”) to print or keep.</p>
 </section>
 <section>
 <h2>Your suppliers and their due dates</h2>
 <p>An admin finds them in Plus, Fournisseurs (suppliers). “Nouveau bon” writes down a delivery (date, number, amount, photo of the delivery note) and how it is paid: later, in cash or by LCN (bill of exchange).</p>
 <p>“Noter un règlement”: tick the delivery notes to pay, then type the LCN’s amount, number and due date. “Ajouter une LCN” writes down several before saving. Each delivery note then says which LCN paid it, and each LCN which notes it pays.</p>
+<p>An LCN written without a delivery note stays apart: it pays no note, old or new, until you say so (“Choisir les bons qu’il paie”).</p>
+<p>Notes paid by somebody else: tick them, then “Autre personne” (another person) and their name. That money is not counted in what you pay, and the goods stay counted with the supplier.</p>
 <p>If the supplier lets go of what is left (40,000 given for 40,240), pick “Remise” (discount) under the total, or later “Compter le reste en remise” in the delivery note: nothing is left to pay.</p>
 <p>“Échéancier” shows, month by month, the LCN to be paid, to whom and on which day. If you allow reminders, the phone tells you 10 days before, 3 days before and on the day. Once the bank has paid one, tap “Marquer payé”.</p>
 <p>A cancelled delivery note or payment stays visible, struck through, until you delete it (“Supprimer le bon”, “Supprimer le règlement”).</p>
